@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-11-25T11:41:57.697229+00:00",
+  "top_k": 10,
+  "tables": [
+    {
+      "key": "airport_day",
+      "zoho_table": "AS_Airport_Day",
+      "file": "airport_day.csv",
+      "rows": 1830,
+      "columns": 9,
+      "bytes": 148847,
+      "sha256": "afdafca8df7d0e27bacaada3c4017d5e1b6c93f673bd36a86de66a1a3a0a5c20"
+    },
+    {
+      "key": "carrier_day",
+      "zoho_table": "AS_Carrier_Day",
+      "file": "carrier_day.csv",
+      "rows": 18905,
+      "columns": 7,
+      "bytes": 1005086,
+      "sha256": "c63960779b52802085fb47e2af7dae287c55ae242fda8827add2ab82d0af0261"
+    },
+    {
+      "key": "weather_impact",
+      "zoho_table": "AS_Weather_Impact",
+      "file": "weather_impact.csv",
+      "rows": 80,
+      "columns": 7,
+      "bytes": 5513,
+      "sha256": "537a47d04c15a636f6c8d492866f02a0b53968d0da8b1dd4e5c41979f75e083d"
+    },
+    {
+      "key": "model_summary",
+      "zoho_table": "AS_Model_Summary",
+      "file": "model_summary.csv",
+      "rows": 4,
+      "columns": 11,
+      "bytes": 856,
+      "sha256": "0d3de93ceea578002bfb9f9b7110c9574ea8ff9e37ef7239ee6115164a0ddd76"
+    },
+    {
+      "key": "model_calibration",
+      "zoho_table": "AS_Model_Calibration",
+      "file": "model_calibration.csv",
+      "rows": 50,
+      "columns": 6,
+      "bytes": 2858,
+      "sha256": "27048d515759c296d5d1baf169ac131c1cc5d49dc6304af54cea51303450ecc6"
+    },
+    {
+      "key": "risk_shortlist",
+      "zoho_table": "AS_Risk_Shortlist",
+      "file": "risk_shortlist.csv",
+      "rows": 3050,
+      "columns": 13,
+      "bytes": 289009,
+      "sha256": "6f5d9e51830e6ce84eed433f95b9ab9ebc5ac5320dc1824dbb0de4d2c74df5fb"
+    }
+  ]
+}

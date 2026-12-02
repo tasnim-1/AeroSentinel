@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+data/*.duckdb
+models/
+mlruns/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

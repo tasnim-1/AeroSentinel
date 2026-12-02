@@ -1,0 +1,47 @@
+feature,label,group,mean_abs_contribution
+buffer_after_inbound_min,Marge restante après l'avion entrant,Rotation de l'avion,0.09988552823581559
+dep_hour,Heure de départ,Horaire et calendrier,0.04108856935948464
+origin_dep_delay_rate_3h,Part de départs en retard (3 h avant T),État de l'aéroport (temps réel),0.03158224689426534
+carrier_origin_delay_rate_28d,Taux de retard récent de la compagnie ici,Historique de retards,0.030029316694885577
+turnaround_sched_min,Temps d'escale programmé,Rotation de l'avion,0.02774032953508427
+distance,Distance,"Vol (compagnie, route)",0.017789379202258933
+fc_dew_point_2m,Point de rosée prévu,Météo prévue,0.015668661414553264
+carrier,Compagnie,"Vol (compagnie, route)",0.015031880323871216
+route_delay_rate_28d,Taux de retard récent sur la route,Historique de retards,0.01502654220694891
+fc_precip_next3h,Cumul de pluie prévu (3 h),Météo prévue,0.014248652578032796
+fc_temperature_2m,Température prévue,Météo prévue,0.013674643285327902
+inbound_delay_asof,Retard connu de l'avion entrant,Rotation de l'avion,0.013066155011444052
+fc_pressure_msl,Pression prévue,Météo prévue,0.012319876205784008
+crs_elapsed_time,Durée programmée,"Vol (compagnie, route)",0.011045640738815515
+fc_visibility,Visibilité prévue,Météo prévue,0.009798807685163977
+origin_delay_rate_7d,Taux de retard récent de l'aéroport (7 j),Historique de retards,0.009333979370171561
+origin_dep_count_3h,Départs de l'aéroport (3 h avant T),État de l'aéroport (temps réel),0.009137476501896032
+prev_leg_status,Statut du vol précédent,Rotation de l'avion,0.008644548250666833
+month,Mois,Horaire et calendrier,0.008606985292617607
+origin_hour_delay_rate_28d,Taux de retard récent à cette heure ici,Historique de retards,0.008573086881565831
+prev_dep_delay_asof,Retard au départ du vol précédent,Rotation de l'avion,0.008305739285300519
+origin_mean_dep_delay_3h,Retard moyen au départ (3 h avant T),État de l'aéroport (temps réel),0.008260765301474762
+fc_gust_max_next3h,Rafales max prévues (3 h),Météo prévue,0.00786130757775705
+fc_cloud_cover,Couverture nuageuse prévue,Météo prévue,0.007729497103684353
+route_flights_28d,Vols récents sur la route,Historique de retards,0.007157344121261301
+fc_wind_speed_10m,Vent prévu,Météo prévue,0.006914223115888546
+dep_dow,Jour de la semaine,Horaire et calendrier,0.006893149983692779
+fc_cloud_cover_low,Nuages bas prévus,Météo prévue,0.006243685670883495
+fc_wind_direction_10m,Direction du vent prévue,Météo prévue,0.004978307221737521
+fc_temp_dewpoint_spread,Écart température–point de rosée,Météo prévue,0.00459715201092111
+origin,Aéroport de départ,"Vol (compagnie, route)",0.004223129175438763
+dest,Destination,"Vol (compagnie, route)",0.0029230093519686585
+fc_relative_humidity_2m,Humidité prévue,Météo prévue,0.002902919527640448
+fc_wind_gusts_10m,Rafales prévues,Météo prévue,0.0019365697055203294
+is_holiday_window,Période de jours fériés,Horaire et calendrier,0.0013794725487882259
+prev_arr_delay_asof,Retard à l'arrivée du vol précédent,Rotation de l'avion,0.0013673671747360266
+fc_snowfall,Neige prévue,Météo prévue,0.0011872543068402778
+is_peak_hour,Heure de pointe,Horaire et calendrier,0.00097693243899236
+fc_precipitation,Précipitations prévues,Météo prévue,0.0007912074957885431
+is_weekend,Week-end,Horaire et calendrier,0.0003648519119502844
+has_prev_leg,Vol précédent identifié,Rotation de l'avion,0.0003317766620149863
+fc_is_rain,Pluie prévue (code météo),Météo prévue,0.00032624071464596534
+fc_is_snow,Neige prévue (code météo),Météo prévue,4.450284600015769e-05
+fc_is_fog,Brouillard prévu,Météo prévue,6.499079142492702e-06
+fc_is_thunderstorm,Orage prévu,Météo prévue,0.0
+fc_is_freezing,Pluie verglaçante prévue,Météo prévue,0.0
